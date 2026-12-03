@@ -1,7 +1,7 @@
 # 👋 ¡Hola! Soy Alvaro Davicino
 
 💻 **Desarrollador Full Stack** | Córdoba, Argentina 🇦🇷 | Estudiante de **Ingeniería en Software** en Universidad Siglo 21.  
-🚀 Co-fundador de **[DSS Software Studio](https://dssoftwarestudio.com.ar/)**, donde desarrollamos sitios web y paneles de administración para negocios reales.  
+🚀 Co-fundador de **[DSS Software Studio](https://dssoftwarestudio.com.ar/)**, donde desarrollamos sitios web y paneles de administración para negocios reales ([web](https://dssoftwarestudio.com.ar/) · [Instagram](https://www.instagram.com/ds.softwarestudio/)).  
 📚 Me gusta llevar los proyectos de punta a punta: diseño, desarrollo, deploy y mantenimiento en producción.
 
 ---
@@ -78,4 +78,9 @@
 
 [![Email](https://img.shields.io/badge/Email-alvarodavicino64%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvarodavicino64@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alvaro%20Davicino-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alvaro-davicino-19b081313)
-[![Web](https://img.shields.io/badge/DSS-Software%20Studio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dssoftwarestudio.com.ar/)
+
+
+**DSS Software Studio**
+
+[![Web](https://img.shields.io/badge/Web-dssoftwarestudio.com.ar-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dssoftwarestudio.com.ar/)
+[![Instagram](https://img.shields.io/badge/Instagram-@ds.softwarestudio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ds.softwarestudio/)
