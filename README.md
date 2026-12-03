@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Alvaro Davicino
 
-<!--
-**alvarodavicino9/alvarodavicino9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desarrollador Full Stack** | Córdoba, Argentina 🇦🇷 | Estudiante de **Ingeniería en Software** en Universidad Siglo 21.
+🚀 Co-fundador de **[DSS Software Studio](https://dssoftwarestudio.com.ar/)**, donde desarrollamos sitios web y paneles de administración para negocios reales.
+📚 Me gusta llevar los proyectos de punta a punta: diseño, desarrollo, deploy y mantenimiento en producción.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tecnologías y herramientas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,nodejs,python,django,postgres,supabase,git,github,vercel&perline=8" alt="Tecnologías" />
+</p>
+
+- **Lenguajes:** JavaScript, TypeScript, Python, SQL
+- **Frontend:** React, Next.js, Vite, Tailwind CSS, Framer Motion
+- **Backend y datos:** Node.js, Django, Supabase (PostgreSQL)
+- **Deploy:** Vercel, Railway
+- **Análisis de datos:** Pandas, NumPy, Excel, Power BI, Tableau
+- **Otros:** Git, GitHub, trabajo en equipo con ramas y pull requests
+
+---
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**DSS Software Studio**](https://github.com/alvarodavicino9/DSS.SoftwareStudio) | Sitio de nuestro estudio de desarrollo web | JavaScript |
+| [**Boom Zapas**](https://github.com/alvarodavicino9/Boomzapas_) | E-commerce de zapatillas con backend propio | TypeScript · Node.js |
+| [**BasquetScore**](https://github.com/alvarodavicino9/basquetscore) | Resultados y partidos de básquet en vivo | TypeScript · Next.js |
+| [**Il Bravo**](https://github.com/alvarodavicino9/ilbravo_) | Sistema automático de turnos y reservas online | TypeScript |
+| [**Hipermat**](https://github.com/alvarodavicino9/Proyecto_hipermat) | Tienda web de materiales y artefactos de construcción | TypeScript |
+| [**Fuegos**](https://github.com/alvarodavicino9/Proyecto_fuegos) | Web para hamburguesería con panel de ventas y stock | TypeScript |
+
+---
+
+## 📊 Estadísticas de GitHub
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=alvarodavicino9&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvarodavicino9&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" height="165" />
+</p>
+
+---
+
+## 🌱 Un poco más de info
+
+- 🎯 Objetivo actual: seguir creciendo como desarrollador Full Stack y sumar experiencia en equipos profesionales.
+- 📈 También me interesa el **análisis de datos** y aplicar Machine Learning en proyectos reales.
+- 🤝 Abierto a oportunidades laborales y proyectos freelance.
+
+---
+
+## 📫 Cómo contactarme
+
+[![Email](https://img.shields.io/badge/Email-alvarodavicino64%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvarodavicino64@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alvaro%20Davicino-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alvaro-davicino-19b081313)
+[![Web](https://img.shields.io/badge/DSS-Software%20Studio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dssoftwarestudio.com.ar/)
