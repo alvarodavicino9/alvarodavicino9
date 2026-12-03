@@ -8,16 +8,35 @@
 
 ## 🔧 Tecnologías y herramientas
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,nodejs,python,django,postgres,supabase,git,github,vercel&perline=8" alt="Tecnologías" />
-</p>
-
 - **Lenguajes:** JavaScript, TypeScript, Python, SQL
 - **Frontend:** React, Next.js, Vite, Tailwind CSS, Framer Motion
-- **Backend y datos:** Node.js, Django, Supabase (PostgreSQL)
-- **Deploy:** Vercel, Railway
-- **Análisis de datos:** Pandas, NumPy, Excel, Power BI, Tableau
-- **Otros:** Git, GitHub, trabajo en equipo con ramas y pull requests
+- **Backend:** Node.js, Django, APIs REST
+- **Bases de datos:** PostgreSQL, Supabase, SQLite
+- **DevOps y deploy:** Docker, Vercel, Railway, Git, GitHub (ramas, pull requests y trabajo en equipo)
+
+---
+
+## 🗄️ Manejo de datos
+
+- Diseño y modelado de **bases de datos relacionales**: tablas, relaciones, claves e índices.
+- Consultas **SQL**: `JOIN`, agregaciones, subconsultas, CTEs y funciones de ventana.
+- **Seguridad y permisos** a nivel de fila (RLS) y roles de usuario en Supabase.
+- **Carga e importación de datos** desde Excel y CSV hacia la base, con validación y limpieza previa.
+- Integración de datos con **APIs REST** y formatos JSON / CSV.
+- Paneles de administración para que los clientes carguen y mantengan sus propios datos.
+
+---
+
+## 📈 Análisis de datos
+
+- **SQL** para extraer, filtrar y resumir datos.
+- **Python:** Pandas y NumPy para limpieza, transformación y análisis exploratorio (EDA).
+- **Excel avanzado:** tablas dinámicas, BUSCARV / BUSCARX, fórmulas condicionales y gráficos.
+- **Power BI:** Power Query, modelado de datos, medidas DAX y dashboards interactivos.
+- **Tableau** para visualización y reportes.
+- **Procesos ETL:** extracción, limpieza y transformación de datos de distintas fuentes.
+- **KPIs y reportes** para la toma de decisiones de negocio.
+- Estadística descriptiva y nociones de **análisis predictivo / Machine Learning**.
 
 ---
 
@@ -50,7 +69,7 @@
 ## 🌱 Un poco más de info
 
 - 🎯 Objetivo actual: seguir creciendo como desarrollador Full Stack y sumar experiencia en equipos profesionales.
-- 📈 También me interesa el **análisis de datos** y aplicar Machine Learning en proyectos reales.
+- 📈 Me interesa unir el **desarrollo de software** con el **análisis de datos** para resolver problemas de negocio reales.
 - 🤝 Abierto a oportunidades laborales y proyectos freelance.
 
 ---
