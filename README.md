@@ -1,7 +1,7 @@
 # 👋 ¡Hola! Soy Alvaro Davicino
 
-💻 **Desarrollador Full Stack** | Córdoba, Argentina 🇦🇷 | Estudiante de **Ingeniería en Software** en Universidad Siglo 21.
-🚀 Co-fundador de **[DSS Software Studio](https://dssoftwarestudio.com.ar/)**, donde desarrollamos sitios web y paneles de administración para negocios reales.
+💻 **Desarrollador Full Stack** | Córdoba, Argentina 🇦🇷 | Estudiante de **Ingeniería en Software** en Universidad Siglo 21.  
+🚀 Co-fundador de **[DSS Software Studio](https://dssoftwarestudio.com.ar/)**, donde desarrollamos sitios web y paneles de administración para negocios reales.  
 📚 Me gusta llevar los proyectos de punta a punta: diseño, desarrollo, deploy y mantenimiento en producción.
 
 ---
@@ -37,8 +37,12 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=alvarodavicino9&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvarodavicino9&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alvarodavicino9&theme=tokyonight" alt="Estadísticas de GitHub" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alvarodavicino9&theme=tokyonight" alt="Lenguajes más usados" height="160" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=alvarodavicino9&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
 </p>
 
 ---
